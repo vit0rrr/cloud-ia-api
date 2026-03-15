@@ -1,0 +1,15 @@
+services:
+  db:
+    image: postgres:15
+    container_name: postgres_cloud_ia
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_DB: cloud_db        
+      POSTGRES_USER: vitor
+      POSTGRES_PASSWORD: password123
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:
